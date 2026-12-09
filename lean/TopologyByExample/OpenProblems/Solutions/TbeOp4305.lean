@@ -11,11 +11,12 @@ public import TopologyByExample.Theorems.UltrafilterCardinalities
 /-!
 # Not every separable compactum is an image of a countably dense homogeneous compactum
 
-Problem TBE-OP-4305 (Nyikos's problem section, H35) asks whether every nonempty separable compact
-Hausdorff space is a continuous image of a countably dense homogeneous (CDH) compact Hausdorff
-space. The answer is no, by a cardinality bound of Arhangel'skii and van Mill: a Hausdorff CDH
-space has at most continuum many points. The space of ultrafilters on `ℕ` is a separable compact
-Hausdorff space with `2 ^ 𝔠` points, so it is not a continuous image of any Hausdorff CDH space.
+Problem TBE-OP-4305 (problem H35 of Nyikos's problem section, contributed by Arhangel'skii)
+asks whether every nonempty separable compact Hausdorff space is a continuous image of a countably
+dense homogeneous (CDH) compact Hausdorff space. The answer is no, by a cardinality bound of
+Arhangel'skii and van Mill: a Hausdorff CDH space has at most continuum many points. The space of
+ultrafilters on `ℕ` is a separable compact Hausdorff space with `2 ^ 𝔠` points, so it is not a
+continuous image of any Hausdorff CDH space.
 
 The bound is proved by coding. Fix a countable dense set `D`. For a point `x ∉ D`, the set
 `D ∪ {x}` is countable and dense, so some homeomorphism `h` carries it onto `D`. The partial map
@@ -29,8 +30,9 @@ such partial maps.
   `𝔠`.
 * `disproved`: the negation of the problem.
 
-The theorem of Arhangel'skii and van Mill and the source question were checked only through
-a literature search made with OpenAI's Codex, not read directly in writing this file.
+Theorem 2.1 of Arhangel'skii and van Mill (Proc. Amer. Math. Soc. 141 (2013), p. 4032) and its
+proof, and problem H35 (Topology Proc. 20 (1995), p. 300), were read directly; the coding argument
+above is their proof of Theorem 2.1, specialised to CDH spaces.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

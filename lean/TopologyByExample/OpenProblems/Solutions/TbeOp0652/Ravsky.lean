@@ -35,8 +35,10 @@ every `n` (take `a` and `b` in coordinate `n`). A continuous homomorphism `f` in
 group therefore maps `c` into every neighbourhood of `1`; in a `T₁` group, `f c = 1`, so `f` is not
 injective.
 
-Ravsky's paper and the source question were checked only through a literature search made with
-OpenAI's Codex, not read directly in writing this file.
+Ravsky's Example 4.1 (Mat. Stud. 16 (2001), p. 47) and its proof, and Guran's Problem 5 (Mat.
+Stud. 10 (1998), p. 224), were read directly. The book of Arhangel'skii and Tkachenko was not read
+directly: the wording of its Open Problem 2.4.2 was checked only through Tkachenko's 2019 report on
+the book's problems and an earlier literature search made with OpenAI's Codex.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

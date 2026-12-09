@@ -40,8 +40,8 @@ encoding of `unif` would then lie in the image of `f`, hence in `Y`, which it do
   attains `unif` on any finite number of blocks.
 * `disproved`: the negation of the problem.
 
-Filippov's paper and Michael's question were checked only through a literature search made with
-OpenAI's Codex, not read directly in writing this file.
+Filippov's Example (Comment. Math. Univ. Carolin. 45 (2004), pp. 735–736) and Michael's Question
+3.3 (*Open Problems in Topology*, 1990, p. 276) were read directly.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

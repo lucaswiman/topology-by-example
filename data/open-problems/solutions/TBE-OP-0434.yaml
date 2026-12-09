@@ -14,6 +14,6 @@ notes: 'Yes: t-equivalent compact Hausdorff spaces (with homeomorphic C_p-spaces
   h of C_p(X) onto C_p(Y) it builds closed sets G(n,m) ⊆ Xⁿ × Y whose fibres over Xⁿ are finite (openness
   of h) and whose projections cover Y (continuity of h); closed maps with finite fibres do not raise tightness,
   which gives t(Y) ≤ t(X) for infinite spaces. Finite and empty spaces are treated separately (C_p of
-  a finite space is locally compact, which forces the other space to be finite). Okunev''s paper and the
-  question were checked only through an OpenAI Codex literature search, not read directly by the agent
-  that wrote the proof. Not claimed as new.'
+  a finite space is locally compact, which forces the other space to be finite). Okunev''s Corollary 1.5
+  (p. 337), with the proofs of his Theorem 1.1 and Proposition 1.2, and Problem 32 (p. 611) were read
+  directly. Not claimed as new.'

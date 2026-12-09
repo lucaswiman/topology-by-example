@@ -15,5 +15,6 @@ notes: 'Yes: every first-countable monotonically compact LOTS is metrizable (Ben
   2009 finite-refinement observation, it uses the infinite Ramsey theorem for pairs (proved in the file)
   and Urysohn functions to find countably many continuous real functions separating points, so the space
   embeds in a countable power of ℝ; this replaces the published route through property K and partition
-  relations on ω₁. Gruenhage''s papers and the question were checked only through an OpenAI Codex literature
-  search, not read directly by the agent that wrote the proof. Not claimed as new.'
+  relations on ω₁. Question 10(c) (p. 5), Gruenhage''s 2008 Theorem 4.1 and his 2009 Theorem 0.1 with
+  its proof (whose Claim 2 is the finite-refinement observation) were read directly, the papers in the
+  author''s manuscript versions. Not claimed as new.'

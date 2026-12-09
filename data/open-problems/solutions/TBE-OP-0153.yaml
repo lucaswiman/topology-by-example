@@ -16,6 +16,5 @@ notes: 'No: Michael''s question (Open Problems in Topology (1990), Michael''s ch
   with sup (n+1)x(n,i) = ∞, and Φ(x) is the set of points of Y supported in the support of x. A selection
   would be face-preserving; Brouwer''s theorem and compactness then put the uniform point, which is not
   in Y, in its image. The catalogue statement does not require Y to be convex, but the witness''s Y is
-  proved convex, so it also answers Michael''s question as posed. Filippov''s paper and the question were
-  checked only through an OpenAI Codex literature search, not read directly by the agent that wrote the
-  proof. Not claimed as new.'
+  proved convex, so it also answers Michael''s question as posed. Filippov''s Example (pp. 735-736) and
+  Michael''s Question 3.3 (p. 276) were read directly. Not claimed as new.'

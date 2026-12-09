@@ -34,8 +34,9 @@ the space, such that whenever an open cover refines another, so do their images.
   `g a` separate the pairs of each class. Countably many continuous real functions then separate
   the points, so `X` embeds into a countable power of `ℝ`.
 
-Gruenhage's papers and the source question were checked only through a literature search made
-with OpenAI's Codex, not read directly in writing this file.
+Question 10(c) (p. 5), Gruenhage's 2008 Theorem 4.1 and his 2009 Theorem 0.1 with its proof
+(whose Claim 2 is the finite-refinement step above) were read directly, the papers in the author's
+manuscript versions.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

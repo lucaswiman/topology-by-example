@@ -19,8 +19,9 @@ compact Hausdorff spaces are discrete, of tightness `0` (empty) or `1`; if `X` i
 `C_p(X)` is locally compact, hence so is `C_p(Y)`, which forces `Y` to be finite; and `X` is empty
 exactly when `C_p(X)` is a single point.
 
-Okunev's paper and the source question were checked only through a literature search made with
-OpenAI's Codex, not read directly in writing this file.
+Okunev's Corollary 1.5 (Comment. Math. Univ. Carolin. 43 (2002), p. 337), with the proofs of
+Theorem 1.1 and Proposition 1.2 on which it rests, and Problem 32 of *Open Problems in Topology*
+(1990, p. 611) were read directly.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

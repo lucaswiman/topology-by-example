@@ -54,8 +54,8 @@ the sequence, hence in `G`; so the outer point over `v` lies in `F`, a contradic
 * D. Shakhmatov and M. Tkachenko, *A compact Hausdorff topology that is a `T₁`-complement of
   itself*, Fund. Math. 175 (2002), 163–173.
 
-The paper of Shakhmatov and Tkachenko and Watson's question were checked only through a literature
-search made with OpenAI's Codex, not read directly in writing this file.
+Corollary 3.8 (p. 171), Lemmas 2.2 and 2.3 and Theorem 3.1 of Shakhmatov and Tkachenko, with
+their proofs, and Watson's Problem 93 (p. 65) were read directly.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

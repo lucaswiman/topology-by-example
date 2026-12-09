@@ -15,6 +15,6 @@ notes: 'Yes: an infinite set can carry two homeomorphic compact Hausdorff topolo
   paper''s Lemma 2.3. The second topology is the transport of the duplicate topology by a layer swap of
   the special form (p,0) ↦ (p,1), (p,1) ↦ (ψp,0); the bijection ψ of ω* comes from two choices of distinct
   representatives over the 2^𝔠 requirements and a cardinal extension of a partial bijection, in place
-  of the paper''s transfinite matching recursion (Lemma 2.2). The paper and the question were checked
-  only through an OpenAI Codex literature search, not read directly by the agent that wrote the proof.
-  Not claimed as new.'
+  of the paper''s transfinite matching recursion (Lemma 2.2). Corollary 3.8 (p. 171), Lemmas 2.2-2.3 and
+  Theorem 3.1 with their proofs, and Watson''s Problem 93 (p. 65), were read directly. Not claimed as
+  new.'

@@ -26,9 +26,10 @@ continuous in `Δ`-Baire paratopological groups.
 * `isTopologicalGroup_of_locallyPseudocompact`: the main theorem.
 * `proved`: the catalogue statement.
 
-The attributions to Choban–Kenderov–Moors and to Reznichenko, and the source question, were
-checked only through a literature search made with OpenAI's Codex, not read directly in writing
-this file.
+The remark after Theorem 2 of Choban–Kenderov–Moors (p. 58), and Reznichenko's Theorems 1 and 2
+and Proposition 1 with their proofs, were read directly. The book posing the question was not
+read directly: its wording was checked only through Tkachenko's 2019 report on the book's problems
+and an earlier literature search made with OpenAI's Codex.
 
 This file was written by Claude (Anthropic's AI model) working under the direction of
 Lucas Wiman (lucaswiman).

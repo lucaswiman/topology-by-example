@@ -15,5 +15,8 @@ notes: 'Yes: every paratopological group that is Tychonoff and has a pseudocompa
   regular pseudocompact space every sequence of nonempty open sets has an accumulation point; a nested
   construction inside the pseudocompact neighbourhood then gives, for each closed neighbourhood C of the
   identity, a nonempty open W with W⁻¹W ⊆ C, so inversion is continuous at the identity and hence everywhere.
-  The papers and the book''s question were checked only through an OpenAI Codex literature search, not
-  read directly by the agent that wrote the proof. Not claimed as new.'
+  The remark after Theorem 2 of Choban-Kenderov-Moors and Reznichenko''s Theorems 1-2 and Proposition
+  1, with their proofs, were read directly. The Arhangel''skii-Tkachenko book was not read directly: the
+  wording of its Open Problem 2.4.5 was checked only through M. Tkachenko''s 2019 report on the book''s
+  problems (Questions Answers Gen. Topology 37) and an OpenAI Codex literature search. Not claimed as
+  new.'
